@@ -1,0 +1,100 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fire Reporting & Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Online Fire Reporting System</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="register.php">Report Fire</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact Us</a>
+
+</nav>
+</header>
+
+
+
+<section class="hero">
+
+<h2>Emergency Fire Reporting Platform</h2>
+
+<p>
+Report fire incidents quickly and help emergency teams respond faster.
+This system allows communities to improve safety by reporting fire emergencies
+through an online platform.
+</p>
+
+<a href="login.php" class="btn">Report Fire Now</a>
+
+</section>
+
+<section class="features">
+
+<h2>System Features</h2>
+
+<div class="feature-box">
+<h3>Quick Fire Reporting</h3>
+<p>Citizens can quickly report fire emergencies online.</p>
+</div>
+
+<div class="feature-box">
+<h3>Real-Time Monitoring</h3>
+<p>Emergency teams can monitor fire reports immediately.</p>
+</div>
+
+<div class="feature-box">
+<h3>Community Safety</h3>
+<p>Improves communication between citizens and firefighters.</p>
+</div>
+
+</section>
+
+<script>
+
+function validateForm(){
+
+let username = document.getElementById("username").value;
+let email = document.getElementById("email").value;
+let phone = document.getElementById("phone").value;
+let password = document.getElementById("password").value;
+
+let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+let phonePattern = /^[0-9]{10}$/;
+
+if(username == ""){
+alert("Username is required");
+return false;
+}
+
+if(!email.match(emailPattern)){
+alert("Please enter a valid email address");
+return false;
+}
+
+if(password.length < 6){
+alert("Password must be at least 6 characters");
+return false;
+}
+
+alert("Form submitted successfully!");
+return true;
+}
+</script>
+<footer>
+<p>© 2026 Fire Reporting & Management System</p>
+</footer>
+
+
+</body>
+</html>
